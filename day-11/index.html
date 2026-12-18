@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Day 11 CSS experiment with the cascade, inheritance, and specificity.">
+  <title>Day 11 | CSS Specificity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">30 Day Frontend Challenge · Day 11</p>
+    <div class="box">
+      <h1 id="title" class="heading">Who wins?</h1>
+      <p>The heading is red because the ID selector has higher specificity.</p>
+      <p class="heading">This paragraph uses the later class rule.</p>
+      <p>This paragraph inherits the body’s color and font family.</p>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">What to inspect</h2>
+      <p>Inspect “Who wins?” in DevTools. The Styles pane shows the competing rules, and Computed shows the final color.</p>
+      <p>The border around the page belongs to the body. The heading does not inherit it.</p>
+    </section>
+    <p><a href="../">Back to challenge home</a></p>
+  </main>
+</body>
+</html>
