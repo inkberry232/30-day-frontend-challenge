@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+</head>
+<body>
+  <h1>Student Registration</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student details</legend>
+
+      <p>
+        <label for="fullname">Full name</label><br>
+        <input type="text" id="fullname" name="fullname" required>
+      </p>
+
+      <p>
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <p>
+        <label for="password">Password</label><br>
+        <input type="password" id="password" name="password">
+      </p>
+
+      <p>
+        <label for="dob">Date of birth</label><br>
+        <input type="date" id="dob" name="date_of_birth">
+      </p>
+
+      <fieldset>
+        <legend>Gender</legend>
+        <label>
+          <input type="radio" id="gender-male" name="gender" value="male">
+          Male
+        </label>
+        <label>
+          <input type="radio" id="gender-female" name="gender" value="female">
+          Female
+        </label>
+        <label>
+          <input type="radio" id="gender-other" name="gender" value="other">
+          Other
+        </label>
+      </fieldset>
+
+      <p>
+        <label for="course">Course</label><br>
+        <select id="course" name="course">
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="javascript">JavaScript</option>
+        </select>
+      </p>
+
+      <fieldset>
+        <legend>Interests</legend>
+        <label>
+          <input type="checkbox" name="interests" value="web-design">
+          Web design
+        </label>
+        <label>
+          <input type="checkbox" name="interests" value="coding">
+          Coding
+        </label>
+        <label>
+          <input type="checkbox" name="interests" value="technology">
+          Technology
+        </label>
+      </fieldset>
+
+      <p>
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="5" cols="40"></textarea>
+      </p>
+    </fieldset>
+
+    <p>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </p>
+  </form>
+</body>
+</html>
